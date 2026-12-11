@@ -15,7 +15,7 @@ the same place. Play well now, and your past fights for you later.
 | Platform | Android, landscape. Built in Godot 4.7. |
 | My role | Solo project: game design, systems and balance, playtesting, direction of art, audio and trailer, English and Turkish localization, release. |
 | Scope | 6 bosses, 8 weapons, 100+ cards, 16 fusions, 3 worlds, 3 companions |
-| More | [yusufkrtp.com](https://yusufkrtp.com) · [how I work](https://github.com/yusufkrtp) · [trailer (40 s, no sound)](media/trailer-720p.mp4) |
+| More | [yusufkrtp.com](https://yusufkrtp.com) · [how I work](https://github.com/yusufkrtp) · [trailer (40 s, no sound)](https://yusufkrtp.github.io/echo-design/media/trailer-720p.mp4) |
 
 This repository is the game's design documentation: why each rule and number
 is what it is, what was measured, and what changed because of it. It holds no
