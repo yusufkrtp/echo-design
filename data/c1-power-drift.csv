@@ -1,0 +1,8 @@
+# Power drift before the time gate: player DPS against regular enemy health
+# Source: design journal 2026-09-06 "Time gate" (power-growth simulation that applies the real upgrade pool to a simulated player)
+# Date: 2026-09-06. Simulation, not a recorded run. Version: before 1.1.
+seconds,player_dps,enemy_hp,ratio
+0,66,30,2.2
+90,1265,86,14.7
+180,18415,238,77.4
+300,214377,350,612

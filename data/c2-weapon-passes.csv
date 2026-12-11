@@ -1,0 +1,13 @@
+# Weapon balance passes: seconds to kill all six bosses (offense arm sum) and normal runs won out of 5
+# Source: testing/test-bot.md, first weapon pass (12 Oct 2026) and passes 3 and 4 (13 Oct 2026)
+# Test bot, medium skill profile, seeds 1-5. Pass 4 retuned only Heavy Pistol, Assault Rifle and Scythe; empty = not re-run.
+# Weapon names are the in-game English names (the bot report used internal ids).
+weapon,pass1_s,pass3_s,pass4_s,pass1_won,pass3_won,pass4_won
+Buckshot,87,81,,1,4,
+Laser,139,93,,2,3,
+Burst Fire,118,100,,1,4,
+Pistol,165,127,,1,1,
+Lightning,215,144,,0,3,
+Assault Rifle,313,148,163,0,0,2
+Heavy Pistol,170,187,117,0,0,3
+Scythe,423,319,200,0,3,3

@@ -1,0 +1,7 @@
+# How the echo should aim: echo share of total damage under three aim rules (range across 4 play styles)
+# Source: decision record 0001. Simulation, 180 s runs, 4 play styles. Date: September 2026.
+# Full re-aim (69-84% hit rate) was rejected and is not plotted.
+rule,share_min_pct,share_max_pct
+exact replay,7,12
+30 degree cone,15,25
+50 degree cone (chosen),17,30

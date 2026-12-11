@@ -1,0 +1,8 @@
+# Does the weak point pay? Average damage taken per boss fight, test bot with (A) and without (B) the boss playbook
+# Source: testing/test-bot.md, A/B table. Date: 12 Oct 2026. Medium skill profile, seeds 1-6.
+boss,fight_s_a,fight_s_b,damage_a,damage_b
+Nemean Lion,29,56,48,35
+Hydra,23,24,20,47
+Echidna,22,22,7,86
+Polyphemus,22,16,0,48
+Typhon,32,28,13,3
